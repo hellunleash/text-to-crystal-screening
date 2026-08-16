@@ -1,0 +1,42 @@
+diff --git a/chemeleon/utils/download.py b/chemeleon/utils/download.py
+index 7afa05e..cd09779 100644
+--- a/chemeleon/utils/download.py
++++ b/chemeleon/utils/download.py
+@@ -3,10 +3,32 @@ import requests
+ 
+ 
+ def download_file(url: str, dest_path: str) -> None:
+-    """Download a file from a URL to a local destination."""
+-    response = requests.get(url, stream=True)
+-    response.raise_for_status()  # Check for HTTP errors
++    """Download a file from a URL to a local destination.
++
++    The figshare.com/ndownloader/... URLs in constants.py answer with a bare
++    HTTP 202 and an empty body, which raise_for_status() accepts, leaving a
++    0-byte checkpoint behind. Redirect those to the ndownloader host, which
++    serves the S3 object directly, and verify the size before keeping the file.
++    """
++    url = url.replace("https://figshare.com/ndownloader/", "https://ndownloader.figshare.com/")
++
++    response = requests.get(url, stream=True, allow_redirects=True, timeout=120)
++    response.raise_for_status()
++    if response.status_code != 200:
++        raise RuntimeError(f"Expected HTTP 200 for {url}, got {response.status_code}")
++
++    expected = int(response.headers.get("Content-Length", 0))
+     os.makedirs(os.path.dirname(dest_path), exist_ok=True)  # Ensure directory exists
+-    with open(dest_path, "wb") as f:
+-        for chunk in response.iter_content(chunk_size=8192):
++    written = 0
++    tmp_path = dest_path + ".part"
++    with open(tmp_path, "wb") as f:
++        for chunk in response.iter_content(chunk_size=1 << 20):
+             f.write(chunk)
++            written += len(chunk)
++
++    if expected and written != expected:
++        os.remove(tmp_path)
++        raise RuntimeError(
++            f"Truncated download for {url}: got {written} bytes, expected {expected}"
++        )
++    os.replace(tmp_path, dest_path)
