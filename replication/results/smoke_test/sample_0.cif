@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       LiMnO4
+_chemical_formula_sum              "Li1 Mn1 O4"
+_cell_length_a       2.9617580074908942
+_cell_length_b       4.534244147064901
+_cell_length_c       5.191405773162842
+_cell_angle_alpha    89.9540151784875
+_cell_angle_beta     90.13881248592617
+_cell_angle_gamma    89.83576415799288
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Li  Li1       1.0  0.02455192245543003  0.735864520072937  0.14244240522384644  1.0000
+  Mn  Mn1       1.0  0.5249520540237427  0.23091717064380646  0.6331735849380493  1.0000
+  O   O1        1.0  0.521323025226593  0.4759197235107422  0.22842735052108767  1.0000
+  O   O2        1.0  0.019599195569753647  0.36150607466697693  0.6835262775421143  1.0000
+  O   O3        1.0  0.5246643424034119  0.9758713841438293  0.41850110888481146  1.0000
+  O   O4        1.0  0.523556649684906  0.974730372428894  0.9092141985893251  1.0000
