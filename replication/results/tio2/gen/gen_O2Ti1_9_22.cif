@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       O6Ti3
+_chemical_formula_sum              "O6 Ti3"
+_cell_length_a       3.1972864772794747
+_cell_length_b       5.037562277244745
+_cell_length_c       6.188778877258301
+_cell_angle_alpha    89.87711877975522
+_cell_angle_beta     89.93194174013355
+_cell_angle_gamma    90.07257023087281
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  O   O1        1.0  0.9101006388664248  0.9795946478843689  0.8570060133934022  1.0000
+  O   O2        1.0  0.41432794928550715  0.18563279509544373  0.5733456611633301  1.0000
+  O   O3        1.0  0.9143989682197571  0.3735935389995575  0.15030843019485474  1.0000
+  O   O4        1.0  0.9114058017730715  0.6375083327293396  0.5348196625709534  1.0000
+  O   O5        1.0  0.4133850634098054  0.5604652166366577  0.8657236695289614  1.0000
+  O   O6        1.0  0.41265368461608887  0.8567900061607361  0.2274928987026215  1.0000
+  Ti  Ti1       1.0  0.4135439991950989  0.8251985311508179  0.6255160570144654  1.0000
+  Ti  Ti2       1.0  0.9124825596809389  0.32291531562805176  0.7455881237983704  1.0000
+  Ti  Ti3       1.0  0.9158638119697571  0.7195916175842285  0.11023233830928804  1.0000
