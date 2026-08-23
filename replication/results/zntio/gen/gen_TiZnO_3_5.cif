@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       OTiZn
+_chemical_formula_sum              "O1 Ti1 Zn1"
+_cell_length_a       2.9468108025137516
+_cell_length_b       2.88036931106972
+_cell_length_c       5.014317989349365
+_cell_angle_alpha    72.38834630687816
+_cell_angle_beta     72.39924266049354
+_cell_angle_gamma    58.773704323501285
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  O   O1        1.0  0.6581906080245971  0.08942335844039917  0.5503516793251038  1.0000
+  Ti  Ti1       1.0  0.40493401885032654  0.8300040364265442  0.30455854535102844  1.0000
+  Zn  Zn1       1.0  0.9019249081611631  0.32664385437965393  0.8256348967552185  1.0000

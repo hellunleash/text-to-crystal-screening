@@ -1,0 +1,56 @@
+[
+  {
+    "target": "TiZnO",
+    "prompt": "O1 Ti1 Zn1",
+    "n_atoms": 12,
+    "generated": 20,
+    "valid": 0,
+    "unique": 0,
+    "seconds": 92.0
+  },
+  {
+    "target": "ZnTiO3",
+    "prompt": "O3 Ti1 Zn1",
+    "n_atoms": 10,
+    "generated": 20,
+    "valid": 18,
+    "unique": 4,
+    "seconds": 99.2
+  },
+  {
+    "target": "Zn2TiO4",
+    "prompt": "O4 Ti1 Zn2",
+    "n_atoms": 14,
+    "generated": 20,
+    "valid": 10,
+    "unique": 9,
+    "seconds": 108.7
+  },
+  {
+    "target": "Zn2Ti3O8",
+    "prompt": "O8 Ti3 Zn2",
+    "n_atoms": 13,
+    "generated": 20,
+    "valid": 14,
+    "unique": 6,
+    "seconds": 97.0
+  },
+  {
+    "target": "ZnTi2O4",
+    "prompt": "O4 Ti2 Zn1",
+    "n_atoms": 14,
+    "generated": 20,
+    "valid": 9,
+    "unique": 5,
+    "seconds": 101.5
+  },
+  {
+    "target": "Zn2Ti2O5",
+    "prompt": "O5 Ti2 Zn2",
+    "n_atoms": 18,
+    "generated": 20,
+    "valid": 8,
+    "unique": 8,
+    "seconds": 135.0
+  }
+]

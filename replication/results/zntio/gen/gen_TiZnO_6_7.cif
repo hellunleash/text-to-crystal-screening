@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       O2Ti2Zn2
+_chemical_formula_sum              "O2 Ti2 Zn2"
+_cell_length_a       3.0755778564418934
+_cell_length_b       3.032249307982281
+_cell_length_c       9.037144660949707
+_cell_angle_alpha    79.14221859635366
+_cell_angle_beta     80.12884163879065
+_cell_angle_gamma    60.209028833568674
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  O   O1        1.0  0.8825886249542236  0.18779124319553375  0.17091104388237  1.0000
+  O   O2        1.0  0.09939292073249817  0.41471007466316223  0.5355834364891052  1.0000
+  Ti  Ti1       1.0  0.7969404458999634  0.10994807630777359  0.3991253077983856  1.0000
+  Ti  Ti2       1.0  0.2382783144712448  0.5663697719573975  0.11426881700754166  1.0000
+  Zn  Zn1       1.0  0.701297402381897  0.022723061963915825  0.6846726536750793  1.0000
+  Zn  Zn2       1.0  0.9667878150939943  0.28982630372047424  0.9036514163017273  1.0000
