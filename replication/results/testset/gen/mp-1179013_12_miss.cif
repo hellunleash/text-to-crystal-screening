@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NiTi3
+_chemical_formula_sum              "Ni1 Ti3"
+_cell_length_a       2.8038500818664085
+_cell_length_b       2.8071313257591926
+_cell_length_c       7.755671501159668
+_cell_angle_alpha    90.08190502910995
+_cell_angle_beta     90.03001590607246
+_cell_angle_gamma    90.68115148709238
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.4761876165866852  0.05558246374130249  0.41035231947898865  1.0000
+  Ti  Ti1       1.0  0.9844058752059937  0.5520671606063843  0.6300950646400452  1.0000
+  Ti  Ti2       1.0  0.46786949038505554  0.05099992826581001  0.9108245968818665  1.0000
+  Ti  Ti3       1.0  0.9813080430030823  0.5526463985443115  0.18671458959579468  1.0000

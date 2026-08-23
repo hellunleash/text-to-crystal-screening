@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       H3NiTh
+_chemical_formula_sum              "H3 Ni1 Th1"
+_cell_length_a       3.412786915811863
+_cell_length_b       3.368875468165787
+_cell_length_c       5.171175479888916
+_cell_angle_alpha    89.85342232762554
+_cell_angle_beta     90.08781416957413
+_cell_angle_gamma    120.89985526983932
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.5997715592384338  0.16827964782714844  0.15969437360763547  1.0000
+  H   H2        1.0  0.26947811245918274  0.5033265352249146  0.3993915617465973  1.0000
+  H   H3        1.0  0.9376312494277954  0.8373811841011047  0.5348280668258667  1.0000
+  Ni  Ni1       1.0  0.6025980114936829  0.1670493185520172  0.47220104932785034  1.0000
+  Th  Th1       1.0  0.9351441860198975  0.8370658159255981  0.9801284074783325  1.0000

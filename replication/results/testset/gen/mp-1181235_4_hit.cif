@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Gd2O4
+_chemical_formula_sum              "Gd2 O4"
+_cell_length_a       3.350037528765291
+_cell_length_b       4.541505292092946
+_cell_length_c       5.8709821701049805
+_cell_angle_alpha    101.42609448305132
+_cell_angle_beta     89.9637833770032
+_cell_angle_gamma    112.51705169386297
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Gd  Gd1       1.0  0.48974424600601196  0.22649064660072327  0.6964282989501953  1.0000
+  Gd  Gd2       1.0  0.7413886785507202  0.7040071487426758  0.22425174713134766  1.0000
+  O   O1        1.0  0.8254217505455017  0.8986942768096924  0.842571496963501  1.0000
+  O   O2        1.0  0.1283365935087204  0.5166983008384705  0.4854711890220642  1.0000
+  O   O3        1.0  0.12499463558197021  0.46334537863731384  0.9626556634902954  1.0000
+  O   O4        1.0  0.40741822123527527  0.05113839730620384  0.29526904225349426  1.0000

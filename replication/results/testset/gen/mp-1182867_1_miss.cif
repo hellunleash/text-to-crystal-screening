@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       AlO3W2
+_chemical_formula_sum              "Al1 O3 W2"
+_cell_length_a       3.008764639240587
+_cell_length_b       4.671316008235195
+_cell_length_c       5.249658584594727
+_cell_angle_alpha    90.04317994135586
+_cell_angle_beta     90.1360201506833
+_cell_angle_gamma    89.96395765417266
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.8198992609977722  0.4108957052230835  0.8324402570724487  1.0000
+  O   O1        1.0  0.31666630506515503  0.21679121255874634  0.6082234382629395  1.0000
+  O   O2        1.0  0.8182212710380554  0.20696799457073212  0.1830388605594635  1.0000
+  O   O3        1.0  0.3173494040966034  0.6012539863586426  0.9611504077911377  1.0000
+  W   W1        1.0  0.3184598684310913  0.43098655343055725  0.28949764370918274  1.0000
+  W   W2        1.0  0.8164024949073792  0.9228708744049072  0.5144336819648743  1.0000

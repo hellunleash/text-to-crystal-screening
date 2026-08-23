@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       AlBaGeH
+_chemical_formula_sum              "Al1 Ba1 Ge1 H1"
+_cell_length_a       4.324100084142171
+_cell_length_b       4.328737774188261
+_cell_length_c       5.160404682159424
+_cell_angle_alpha    89.88838171497603
+_cell_angle_beta     89.97127485304742
+_cell_angle_gamma    120.57147925633821
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.22760730981826782  0.16915059089660645  0.26915442943573  1.0000
+  Ba  Ba1       1.0  0.8977019786834717  0.5043361186981201  0.7310255169868469  1.0000
+  Ge  Ge1       1.0  0.5578922629356384  0.8347536325454712  0.1991819143295288  1.0000
+  H   H1        1.0  0.22459527850151062  0.17080631852149963  0.6151589751243591  1.0000

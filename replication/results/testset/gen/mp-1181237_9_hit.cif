@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Al3Hf3Pt3
+_chemical_formula_sum              "Al3 Hf3 Pt3"
+_cell_length_a       3.7315752515311202
+_cell_length_b       7.012578360464139
+_cell_length_c       7.014585018157959
+_cell_angle_alpha    119.69695670101152
+_cell_angle_beta     89.97100730758757
+_cell_angle_gamma    89.98922821457164
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.478595107793808  0.8609873056411743  0.86578768491745  1.0000
+  Al  Al2       1.0  0.47719717025756836  0.10472936928272247  0.6198404431343079  1.0000
+  Al  Al3       1.0  0.4760189652442932  0.6058366298675537  0.3694600462913514  1.0000
+  Hf  Hf1       1.0  0.97745418548584  0.4525512754917145  0.6184245347976685  1.0000
+  Hf  Hf2       1.0  0.9789896607398988  0.8577696681022644  0.20620487630367285  1.0000
+  Hf  Hf3       1.0  0.9776155948638917  0.270076721906662  0.028471015393733992  1.0000
+  Pt  Pt1       1.0  0.4757862687110901  0.1990211457014084  0.29007163643836975  1.0000
+  Pt  Pt2       1.0  0.9768675565719606  0.8578714728355408  0.6194992661476135  1.0000
+  Pt  Pt3       1.0  0.4776868224143982  0.5269937515258789  0.9530596137046814  1.0000

@@ -1,0 +1,41 @@
+material_id,prompt,natoms,bin,target_formula,n_samples,n_match,ratio,seconds
+mp-1205353,Orthorhombic crystal lattice of KMnF3 compound,10,10,F3K1Mn1,20,19,0.95,78.9
+mp-1187412,Th(NiH)2 crystal structure in hexagonal form,5,10,H2Ni2Th1,20,11,0.55,87.8
+mp-1207108,Trigonal crystal structure of BaAlGeH for efficient energy storage,4,10,Al1Ba1Ge1H1,20,19,0.95,83.2
+mp-1181237,Hexagonal crystal structure of HfAlPt compound,9,10,Al1Hf1Pt1,20,7,0.35,84.7
+mp-1182867,AlWO4 crystal lattice in orthorhombic symmetry,6,10,Al1O4W1,20,19,0.95,85.3
+mp-1181235,GdO2 exhibiting monoclinic symmetry ,6,10,Gd1O2,20,20,1.0,86.6
+mp-1179013,TiNi compound exhibiting monoclinic crystal system,4,10,Ni1Ti1,20,16,0.8,93.3
+mp-1205318,BaAgBi crystal lattice displaying hexagonal symmetry dimensions,6,10,Ag1Ba1Bi1,20,20,1.0,91.9
+mp-1205330,Detailed view of Ca3SiO crystal with orthorhombic symmetry,10,10,Ca3O1Si1,20,6,0.3,92.5
+mp-1184569,Symmetric trigonal packing of Hg ions,2,10,Hg1,20,20,1.0,92.6
+mp-1181578,Distinctive triclinic symmetry in ErCu(WO4)2 structure,12,20,Cu1Er1O8W2,20,19,0.95,96.5
+mp-1208031,Atomic arrangement in Tm3Ni crystal follows orthorhombic geometry,16,20,Ni1Tm3,20,12,0.6,124.4
+mp-1181515,Detailed view of the cubic arrangement in Dy4Ge6Rh7,17,20,Dy4Ge6Rh7,20,6,0.3,136.9
+mp-1205339,Monoclinic crystal structure of Ge(SeO3)2,18,20,Ge1O6Se2,20,11,0.55,144.6
+mp-1181683,CeSiPd2 crystal exhibits orthorhombic symmetry,16,20,Ce1Pd2Si1,20,6,0.3,120.4
+mp-1205360,Tetragonal CaGe3 crystal structure showing its unique symmetry,16,20,Ca1Ge3,20,7,0.35,120.2
+mp-1186251,Monoclinic crystal structure of Nd2Co3Ge5 compound,20,20,Co3Ge5Nd2,20,8,0.4,173.5
+mp-1205332,Te6RhBr3 exhibiting trigonal symmetry,20,20,Br3Rh1Te6,20,2,0.1,174.2
+mp-2235359,Tetragonal symmetry observed in WO3 crystal arrangement,16,20,O3W1,20,20,1.0,134.4
+mp-1179774,Detailed view of the cubic symmetry in Rb3Pd structure,16,20,Pd1Rb3,20,13,0.65,121.8
+mp-1179614,Distinctive triclinic symmetry observed in SbH3S(O2F3)2,30,30,F6H3O4S1Sb1,20,2,0.1,344.7
+mp-1179224,Unique structural features of SrO10 in tetragonal symmetry,22,30,O10Sr1,20,4,0.2,200.4
+mp-1207724,Hexagonal symmetry of Y2Si3Rh intermetallic compound,24,30,Rh1Si3Y2,20,7,0.35,232.3
+mp-1182183,Tetragonal crystal structure of CaO10 compound,22,30,Ca1O10,20,4,0.2,206.5
+mp-1181729,Monoclinic crystal packing of Eu2Mg3H10 compound,30,30,Eu2H10Mg3,20,6,0.3,345.2
+mp-1205402,Ba3SmIr2O9 exhibiting hexagonal symmetry,30,30,Ba3Ir2O9Sm1,20,0,0.0,332.5
+mp-1180484,MnAgO4 crystal system represented in orthorhombic form,24,30,Ag1Mn1O4,20,16,0.8,224.5
+mp-1213129,Atomic arrangement in Dy2Si3Rh crystal with hexagonal symmetry,24,30,Dy2Rh1Si3,20,10,0.5,227.0
+mp-1238754,Distinctive monoclinic crystal structure of CsHCO3,24,30,C1Cs1H1O3,20,3,0.15,225.0
+mp-1182893,Alumina crystal structure in hexagonal symmetry,26,30,Al5O8,20,8,0.4,263.0
+mp-1204580,Monoclinic NdH6SNO10 crystal lattice,38,40,H6N1Nd1O10S1,20,1,0.05,496.4
+mp-1203076,TmGaNi10 crystal structure in monoclinic form,35,40,Ga21Ni10Tm4,20,0,0.0,422.7
+mp-1204515,Crystallographic depiction of Er3Ge13Rh4 in cubic form,40,40,Er3Ge13Rh4,20,2,0.1,526.5
+mp-1203999,Sb2XeF13 exhibiting triclinic crystallographic system,32,40,F13Sb2Xe1,20,0,0.0,346.0
+mp-1204474,Crystallographic features of ZnCu2H4(SO4)2 in monoclinic symmetry,34,40,Cu2H4O8S2Zn1,20,0,0.0,390.6
+mp-1205081,Orthorhombic crystal structure of Ba3GaSe4Cl,36,40,Ba3Cl1Ga1Se4,20,0,0.0,444.1
+mp-1185888,MgHN crystal structure displaying hexagonal symmetry arrangement,36,40,H1Mg1N1,20,2,0.1,443.5
+mp-1202645,Y5(Si5Ir2)2 crystal lattice showing tetragonal symmetry orientation,38,40,Ir4Si10Y5,20,5,0.25,488.8
+mp-1179754,Atomic arrangement in the orthorhombic crystal lattice of RbBi3S5,36,40,Bi3Rb1S5,20,3,0.15,443.1
+mp-1180529,Unique triclinic crystal structure of LiMnPO5,32,40,Li1Mn1O5P1,20,6,0.3,359.9

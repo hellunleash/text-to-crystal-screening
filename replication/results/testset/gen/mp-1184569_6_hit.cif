@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       Hg2
+_chemical_formula_sum              "Hg2"
+_cell_length_a       3.2605705033467904
+_cell_length_b       3.204708205240891
+_cell_length_c       5.96417760848999
+_cell_angle_alpha    89.88037141293347
+_cell_angle_beta     90.13310686689523
+_cell_angle_gamma    121.16821536793347
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hg  Hg1       1.0  0.26946544647216797  0.7246755957603455  0.35285842418670654  1.0000
+  Hg  Hg2       1.0  0.6127043962478638  0.34180328249931335  0.8500454425811768  1.0000

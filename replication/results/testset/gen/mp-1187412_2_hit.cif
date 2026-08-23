@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       H2Ni2Th
+_chemical_formula_sum              "H2 Ni2 Th1"
+_cell_length_a       3.4676794893513723
+_cell_length_b       3.4757587263609926
+_cell_length_c       5.769732475280762
+_cell_angle_alpha    90.10568711426757
+_cell_angle_beta     90.22977035746494
+_cell_angle_gamma    121.21691841581381
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.8485665321350099  0.7025720477104187  0.8213886022567748  1.0000
+  H   H2        1.0  0.1813074499368668  0.37500572204589844  0.614477276802063  1.0000
+  Ni  Ni1       1.0  0.5153603553771973  0.03537997603416443  0.6625428795814514  1.0000
+  Ni  Ni2       1.0  0.5165409445762634  0.037543490529060364  0.008731367997825146  1.0000
+  Th  Th1       1.0  0.8462539315223695  0.7019751667976379  0.31918343901634216  1.0000

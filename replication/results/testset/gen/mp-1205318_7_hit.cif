@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ag2Ba2Bi2
+_chemical_formula_sum              "Ag2 Ba2 Bi2"
+_cell_length_a       5.096581508010798
+_cell_length_b       5.081364151542022
+_cell_length_c       9.654601097106934
+_cell_angle_alpha    89.99387359826054
+_cell_angle_beta     90.00794223521557
+_cell_angle_gamma    120.00633348452051
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.5864777565002441  0.06634053587913513  0.26324573159217834  1.0000
+  Ag  Ag2       1.0  0.25083041191101074  0.4027614891529083  0.3522525727748871  1.0000
+  Ba  Ba1       1.0  0.9235268831253052  0.7324499487876892  0.6035517454147339  1.0000
+  Ba  Ba2       1.0  0.25573793053627014  0.4025777578353882  0.9829588532447815  1.0000
+  Bi  Bi1       1.0  0.590860903263092  0.06763353943824768  0.7730967402458191  1.0000
+  Bi  Bi2       1.0  0.923329770565033  0.7351430654525757  0.23651239275932312  1.0000
