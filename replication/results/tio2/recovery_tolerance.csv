@@ -1,0 +1,7 @@
+tolerance,structures,recovered,which
+pymatgen default (ltol .2 stol .3 ang 5),raw,3/7,"anatase, columbite, rutile"
+pymatgen default (ltol .2 stol .3 ang 5),relaxed,3/7,"anatase, columbite, rutile"
+repo (ltol .2 stol .3 ang 10),raw,4/7,"P2_1/c, anatase, columbite, rutile"
+repo (ltol .2 stol .3 ang 10),relaxed,4/7,"P2_1/c, anatase, columbite, rutile"
+"ours, loosened (ltol .3 stol .5 ang 10)",raw,4/7,"P2_1/c, anatase, columbite, rutile"
+"ours, loosened (ltol .3 stol .5 ang 10)",relaxed,4/7,"P2_1/c, anatase, columbite, rutile"
