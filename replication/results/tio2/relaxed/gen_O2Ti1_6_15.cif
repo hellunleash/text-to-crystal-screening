@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TiO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.03166323
+_cell_length_b   3.75230473
+_cell_length_c   6.15809725
+_cell_angle_alpha   89.99950823
+_cell_angle_beta   90.00008487
+_cell_angle_gamma   90.00010568
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiO2
+_chemical_formula_sum   'Ti2 O4'
+_cell_volume   70.05281626
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.61797179  -0.05505501  0.75873590  1
+  Ti  Ti1  1  0.11796959  0.44494927  0.39787981  1
+  O  O2  1  0.11797030  0.94488966  0.49562905  1
+  O  O3  1  0.11797294  0.94618921  -0.07418478  1
+  O  O4  1  0.61797014  0.44619801  0.23080045  1
+  O  O5  1  0.61797126  0.44488750  0.66098667  1
