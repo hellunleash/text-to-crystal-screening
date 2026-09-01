@@ -1,0 +1,32 @@
+[
+  {
+    "n_atoms": 3,
+    "generated": 30,
+    "valid": 27,
+    "unique": 6
+  },
+  {
+    "n_atoms": 6,
+    "generated": 30,
+    "valid": 17,
+    "unique": 14
+  },
+  {
+    "n_atoms": 9,
+    "generated": 30,
+    "valid": 3,
+    "unique": 3
+  },
+  {
+    "n_atoms": 15,
+    "generated": 30,
+    "valid": 3,
+    "unique": 3
+  },
+  {
+    "n_atoms": 18,
+    "generated": 30,
+    "valid": 0,
+    "unique": 0
+  }
+]
