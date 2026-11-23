@@ -1,3 +1,161 @@
+diff --git a/chemeleon/scripts/navigate_chemical_system.py b/chemeleon/scripts/navigate_chemical_system.py
+index 5f936e1..512a9fb 100644
+--- a/chemeleon/scripts/navigate_chemical_system.py
++++ b/chemeleon/scripts/navigate_chemical_system.py
+@@ -1,10 +1,12 @@
+ import itertools
++import json
+ from collections import defaultdict
+ from pathlib import Path
+ from fire import Fire
+ from tqdm import tqdm
+ 
+-from pymatgen.core import Composition
++import torch
++from pymatgen.core import Composition, Structure
+ from pymatgen.io.ase import AseAtomsAdaptor
+ from pymatgen.analysis.structure_matcher import StructureMatcher
+ 
+@@ -19,7 +21,11 @@ def navigate_chemical_system(
+     max_natoms: int = 40,
+     max_factor: int = 13,
+     save_dir: str = "results/navigate",
++    only_compositions: str = None,
+ ):
++    # [MOD] `only_compositions`: comma-separated subset of the valid compositions
++    # to sample (e.g. "CsBr,Cs3Bi2Br9"). Only which compositions are visited
++    # changes; the validity check below still uses the full valid set.
+     model = Chemeleon.load_composition_model()
+     model.eval()
+     text_targets = model.hparams.text_targets
+@@ -43,13 +49,52 @@ def navigate_chemical_system(
+         f"Number of unique valid compositions: {len(unique_valid_compositions)} out of {len(all_compositions)}"
+     )
+ 
++    # [MOD] optional subset of compositions to sample
++    compositions_to_sample = unique_valid_compositions
++    if only_compositions:
++        # Fire passes "A,B" as a tuple and "A" as a string
++        if isinstance(only_compositions, str):
++            only_compositions = only_compositions.split(",")
++        wanted = {
++            Composition(c.strip()).reduced_composition.alphabetical_formula
++            for c in only_compositions
++        }
++        compositions_to_sample = [
++            c for c in unique_valid_compositions if c.alphabetical_formula in wanted
++        ]
++        missing = wanted - {c.alphabetical_formula for c in compositions_to_sample}
++        print(f"Sampling {len(compositions_to_sample)} of the valid compositions")
++        if missing:
++            print(f"  not in the valid set, ignored: {sorted(missing)}")
++
++    # [MOD] checkpoint folders: each finished composition's unique structures go
++    # to _partial/, and a marker in _done/ records that it finished, so a
++    # restarted run skips it instead of sampling it again.
++    partial_dir = save_dir / "_partial"
++    done_dir = save_dir / "_done"
++    partial_dir.mkdir(parents=True, exist_ok=True)
++    done_dir.mkdir(parents=True, exist_ok=True)
++
+     # sampling
+     sm = StructureMatcher()
+     collections_gen_st = []
+-    for comp in tqdm(unique_valid_compositions):
+-        print(f"Sampling for {comp}")
++    for comp in tqdm(compositions_to_sample):
+         reduced_natoms = int(comp.num_atoms)
+         comp = comp.reduced_composition.alphabetical_formula
++        tag = comp.replace(" ", "")
++
++        # [MOD] resume: reload a composition finished by an earlier run
++        marker = done_dir / f"{tag}.json"
++        if marker.exists():
++            record = json.loads(marker.read_text())
++            reloaded = [Structure.from_file(partial_dir / name) for name in record["files"]]
++            collections_gen_st.extend(reloaded)
++            print(f"[{comp}] finished in an earlier run ({len(reloaded)} structures), skipping")
++            continue
++
++        print(f"Sampling for {comp}")
++        batch_log = []
++        failed = False
+ 
+         valid_gen_st_list = []
+         for f in range(1, max_factor + 1):
+@@ -62,11 +107,21 @@ def navigate_chemical_system(
+             )
+ 
+             # sampling
+-            gen_atoms_list = model.sample(
+-                text_input=text_input,
+-                n_atoms=n_atoms,
+-                n_samples=n_samples,
+-            )
++            # [MOD] a failed batch (e.g. a transient CUDA error) is skipped rather
++            # than ending the run; the composition is then left unmarked, so a
++            # restart samples it again in full.
++            try:
++                gen_atoms_list = model.sample(
++                    text_input=text_input,
++                    n_atoms=n_atoms,
++                    n_samples=n_samples,
++                )
++            except Exception as exc:
++                print(f"  batch failed ({type(exc).__name__}: {exc}); skipping this size")
++                failed = True
++                if torch.cuda.is_available():
++                    torch.cuda.empty_cache()
++                continue
+             if gen_atoms_list is None:
+                 continue
+             gen_st_list = [
+@@ -74,6 +129,7 @@ def navigate_chemical_system(
+             ]
+ 
+             # validity check
++            n_valid_before = len(valid_gen_st_list)
+             for st in gen_st_list:
+                 if max(st.lattice.abc) > 60:
+                     continue
+@@ -81,11 +137,37 @@ def navigate_chemical_system(
+                     continue
+                 valid_gen_st_list.append(st)
+ 
++            # [MOD] per-batch counts, for the composition-match plot. Recording
++            # only; the filter above is unchanged.
++            batch_log.append({
++                "n_atoms": n_atoms,
++                "generated": len(gen_st_list),
++                "valid": len(valid_gen_st_list) - n_valid_before,
++                "exact_match": sum(
++                    st.composition.reduced_composition.alphabetical_formula == comp
++                    for st in gen_st_list
++                ),
++            })
++
+         # unique structures
+         unique_gen_st_list = [out[0] for out in sm.group_structures(valid_gen_st_list)]
+         print(f"Number of unique structures: {len(unique_gen_st_list)}")
+         collections_gen_st.extend(unique_gen_st_list)
+ 
++        # [MOD] checkpoint this composition. File names start with the requested
++        # composition, because structures that landed on another valid formula
++        # would otherwise collide with that formula's own files.
++        files = []
++        for j, st in enumerate(unique_gen_st_list, 1):
++            c = st.composition.reduced_composition.alphabetical_formula.replace(" ", "")
++            name = f"{tag}__gen_{c}_{len(st)}_{j}.cif"
++            AseAtomsAdaptor.get_atoms(st).write(partial_dir / name)
++            files.append(name)
++        if not failed:
++            marker.write_text(json.dumps(
++                {"composition": comp, "files": files, "batches": batch_log}, indent=2
++            ))
++
+     # final unique structures
+     collections_gen_st = [out[0] for out in sm.group_structures(collections_gen_st)]
+     print(f"Number of final unique structures: {len(collections_gen_st)}")
 diff --git a/chemeleon/utils/download.py b/chemeleon/utils/download.py
 index 7afa05e..cd09779 100644
 --- a/chemeleon/utils/download.py

@@ -1,0 +1,8 @@
+chemeleon/
+__pycache__/
+*.pyc
+.venv/
+venv/
+results/known_dft/db_structures/
+results/figures/*.pdf
+results/figures/fingerprints.npz

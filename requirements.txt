@@ -1,0 +1,15 @@
+# Tested versions (Python 3.11, CUDA 12.8). Install PyTorch for your CUDA first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.6
+transformers<5        # v5 removed a function Chemeleon's text encoder uses
+mace-torch==0.3.16
+pymatgen>=2025.1
+ase>=3.23
+smact>=3.0
+matminer>=0.9
+scikit-learn>=1.5
+numpy
+pandas
+matplotlib
+requests
+tqdm
