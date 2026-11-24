@@ -1,0 +1,15 @@
+{
+  "composition": "Bi1 Br9 Cs6",
+  "files": [
+    "Bi1Br9Cs6__gen_Br1Cs1_16_1.cif",
+    "Bi1Br9Cs6__gen_Br1Cs1_16_2.cif"
+  ],
+  "batches": [
+    {
+      "n_atoms": 16,
+      "generated": 50,
+      "valid": 17,
+      "exact_match": 0
+    }
+  ]
+}

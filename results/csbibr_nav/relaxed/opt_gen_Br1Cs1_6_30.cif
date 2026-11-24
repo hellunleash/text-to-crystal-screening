@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Br3Cs3
+_chemical_formula_sum              "Br3 Cs3"
+_cell_length_a       5.179981672726652
+_cell_length_b       5.203262028104689
+_cell_length_c       11.59945122635475
+_cell_angle_alpha    103.1472263178054
+_cell_angle_beta     102.69292874373608
+_cell_angle_gamma    90.03204744677862
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Br  Br1       1.0  0.8271610714008264  0.10256031215997742  0.7117716253208429  1.0000
+  Br  Br2       1.0  0.49237480598363975  0.7695155330914704  0.04507303820804174  1.0000
+  Br  Br3       1.0  0.15766404690258626  0.4357188329832523  0.37842318378338174  1.0000
+  Cs  Cs1       1.0  0.9924645006005359  0.26959545694243753  0.045099971627790954  1.0000
+  Cs  Cs2       1.0  0.6576476228167091  0.9356388210005787  0.3783999513403659  1.0000
+  Cs  Cs3       1.0  0.32699121407380843  0.6024445863769271  0.7117374011398244  1.0000

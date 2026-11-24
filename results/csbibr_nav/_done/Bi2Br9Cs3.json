@@ -1,0 +1,44 @@
+{
+  "composition": "Bi2 Br9 Cs3",
+  "files": [
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_1.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_2.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_3.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_4.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_5.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_6.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_7.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_14_8.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_9.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_10.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_11.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_12.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_13.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_14.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_15.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_16.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_17.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_18.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_19.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_20.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_21.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_22.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_23.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_24.cif",
+    "Bi2Br9Cs3__gen_Bi2Br9Cs3_28_25.cif"
+  ],
+  "batches": [
+    {
+      "n_atoms": 14,
+      "generated": 50,
+      "valid": 20,
+      "exact_match": 20
+    },
+    {
+      "n_atoms": 28,
+      "generated": 50,
+      "valid": 17,
+      "exact_match": 17
+    }
+  ]
+}

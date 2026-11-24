@@ -1,0 +1,34 @@
+{
+  "composition": "Bi1 Br6 Cs3",
+  "files": [
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_1.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_2.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_3.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_4.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_5.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_6.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_7.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_8.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_10_9.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_20_10.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_20_11.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_20_12.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_20_13.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_20_14.cif",
+    "Bi1Br6Cs3__gen_Bi1Br6Cs3_20_15.cif"
+  ],
+  "batches": [
+    {
+      "n_atoms": 10,
+      "generated": 50,
+      "valid": 29,
+      "exact_match": 29
+    },
+    {
+      "n_atoms": 20,
+      "generated": 50,
+      "valid": 6,
+      "exact_match": 6
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Br4Cs4
+_chemical_formula_sum              "Br4 Cs4"
+_cell_length_a       5.271874226176996
+_cell_length_b       6.981545963223822
+_cell_length_c       12.44449753009602
+_cell_angle_alpha    88.20487432994993
+_cell_angle_beta     90.32718621864446
+_cell_angle_gamma    90.09988815247344
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Br  Br1       1.0  0.07064619388986296  0.27033327448518985  0.13764614575150655  1.0000
+  Br  Br2       1.0  0.06827332791097565  0.1867578094775937  0.5799425762617123  1.0000
+  Br  Br3       1.0  0.5697802817090701  0.6152584941235183  0.8332590971484108  1.0000
+  Br  Br4       1.0  0.5690720671300016  0.6996388459968963  0.3908942896854759  1.0000
+  Cs  Cs1       1.0  0.571934426417372  0.6424529275847181  0.11709211393680471  1.0000
+  Cs  Cs2       1.0  0.06872179444274078  0.2430367127912756  0.8538085981846121  1.0000
+  Cs  Cs3       1.0  0.07159355297909695  0.6885695290570003  0.5889226239511277  1.0000
+  Cs  Cs4       1.0  0.5654362576213101  0.19779703558120643  0.3819469899952411  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Bi2Br6
+_chemical_formula_sum              "Bi2 Br6"
+_cell_length_a       6.8268894423496285
+_cell_length_b       7.187737962381808
+_cell_length_c       7.272273063659668
+_cell_angle_alpha    116.8205683239416
+_cell_angle_beta     102.56716599004508
+_cell_angle_gamma    99.5430520867037
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.5319229364395142  0.7681228518486023  0.9475213289260864  1.0000
+  Bi  Bi2       1.0  0.029749894514679905  0.3038082718849182  0.14672444760799408  1.0000
+  Br  Br1       1.0  0.18342909216880796  0.5609236359596252  0.6081742644309998  1.0000
+  Br  Br2       1.0  0.8867588043212888  0.9960972666740417  0.3170605897903442  1.0000
+  Br  Br3       1.0  0.3207432627677917  0.6654703617095947  0.19617585837841037  1.0000
+  Br  Br4       1.0  0.7077425122261045  0.4144112169742584  0.8586673736572266  1.0000
+  Br  Br5       1.0  0.7879542708396909  0.9054821133613586  0.7584843039512634  1.0000
+  Br  Br6       1.0  0.3645960688591003  0.13956408202648163  0.10058704018592833  1.0000

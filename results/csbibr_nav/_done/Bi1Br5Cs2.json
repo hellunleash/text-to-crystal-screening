@@ -1,0 +1,55 @@
+{
+  "composition": "Bi1 Br5 Cs2",
+  "files": [
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_1.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_2.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_3.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_4.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_5.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_6.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_8_7.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_8.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_9.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_10.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_11.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_12.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_13.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_14.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_15.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_16.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_16_17.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_18.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_19.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_20.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_21.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_22.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_23.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_24.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_25.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_26.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_27.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_28.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_29.cif",
+    "Bi1Br5Cs2__gen_Bi1Br5Cs2_24_30.cif"
+  ],
+  "batches": [
+    {
+      "n_atoms": 8,
+      "generated": 50,
+      "valid": 20,
+      "exact_match": 20
+    },
+    {
+      "n_atoms": 16,
+      "generated": 50,
+      "valid": 14,
+      "exact_match": 14
+    },
+    {
+      "n_atoms": 24,
+      "generated": 50,
+      "valid": 14,
+      "exact_match": 14
+    }
+  ]
+}

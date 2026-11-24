@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Br2Cs2
+_chemical_formula_sum              "Br2 Cs2"
+_cell_length_a       5.122568133880038
+_cell_length_b       5.050894470198404
+_cell_length_c       7.127910614013672
+_cell_angle_alpha    90.00258081585721
+_cell_angle_beta     89.99791650109351
+_cell_angle_gamma    89.98368917648794
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Br  Br1       1.0  0.054182413965463624  0.41322746872901917  0.893325090408325  1.0000
+  Br  Br2       1.0  0.5583117604255675  0.9186269640922546  0.4256317913532256  1.0000
+  Cs  Cs1       1.0  0.05658551305532454  0.4149109423160553  0.39124614000320435  1.0000
+  Cs  Cs2       1.0  0.5576069951057433  0.9188947677612305  0.9297152757644651  1.0000

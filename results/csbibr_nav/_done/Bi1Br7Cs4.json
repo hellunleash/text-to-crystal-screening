@@ -1,0 +1,25 @@
+{
+  "composition": "Bi1 Br7 Cs4",
+  "files": [
+    "Bi1Br7Cs4__gen_Bi1Br7Cs4_12_1.cif",
+    "Bi1Br7Cs4__gen_Bi1Br7Cs4_12_2.cif",
+    "Bi1Br7Cs4__gen_Bi1Br7Cs4_12_3.cif",
+    "Bi1Br7Cs4__gen_Bi1Br7Cs4_12_4.cif",
+    "Bi1Br7Cs4__gen_Bi1Br7Cs4_24_5.cif",
+    "Bi1Br7Cs4__gen_Bi1Br7Cs4_24_6.cif"
+  ],
+  "batches": [
+    {
+      "n_atoms": 12,
+      "generated": 50,
+      "valid": 4,
+      "exact_match": 4
+    },
+    {
+      "n_atoms": 24,
+      "generated": 50,
+      "valid": 2,
+      "exact_match": 2
+    }
+  ]
+}

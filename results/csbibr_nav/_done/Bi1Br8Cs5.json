@@ -1,0 +1,21 @@
+{
+  "composition": "Bi1 Br8 Cs5",
+  "files": [
+    "Bi1Br8Cs5__gen_Bi1Br8Cs5_28_1.cif",
+    "Bi1Br8Cs5__gen_Br1Cs1_14_2.cif"
+  ],
+  "batches": [
+    {
+      "n_atoms": 14,
+      "generated": 50,
+      "valid": 10,
+      "exact_match": 0
+    },
+    {
+      "n_atoms": 28,
+      "generated": 50,
+      "valid": 1,
+      "exact_match": 1
+    }
+  ]
+}
