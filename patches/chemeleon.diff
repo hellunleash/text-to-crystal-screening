@@ -156,6 +156,36 @@ index 5f936e1..512a9fb 100644
      # final unique structures
      collections_gen_st = [out[0] for out in sm.group_structures(collections_gen_st)]
      print(f"Number of final unique structures: {len(collections_gen_st)}")
+diff --git a/chemeleon/scripts/optimize.py b/chemeleon/scripts/optimize.py
+index ada744f..c8f0420 100644
+--- a/chemeleon/scripts/optimize.py
++++ b/chemeleon/scripts/optimize.py
+@@ -23,7 +23,13 @@ def optimize_atoms_list(
+     save_dir: Optional[str] = None,
+     device: Literal["cpu", "cuda"] = "cuda",
+     default_dtype: Literal["float32", "float64"] = "float32",
++    shard: int = 0,
++    num_shards: int = 1,
+ ):
++    # [MOD] `shard` / `num_shards`: run several copies of this script at once,
++    # each relaxing a fixed, disjoint share of the files (every num_shards-th
++    # file, starting at `shard`). Each structure is relaxed exactly as before;
++    # only the scheduling changes. Defaults (0, 1) = the original behaviour.
+     # set save_dir
+     path_dir = Path(path_dir)
+     if save_dir is not None:
+@@ -33,7 +39,10 @@ def optimize_atoms_list(
+         save_dir = path_dir
+ 
+     # set filenames
+-    filenames = list(path_dir.glob("*.cif"))
++    # [MOD] sorted so every copy sees the same order, then take this copy's share
++    filenames = sorted(path_dir.glob("*.cif"))
++    if num_shards > 1:
++        filenames = filenames[shard::num_shards]
+     # check if the file is already optimized
+     already_optimized = list(save_dir.glob("opt_*.cif"))
+     already_optimized = [f.name[4:] for f in already_optimized]
 diff --git a/chemeleon/utils/download.py b/chemeleon/utils/download.py
 index 7afa05e..cd09779 100644
 --- a/chemeleon/utils/download.py
