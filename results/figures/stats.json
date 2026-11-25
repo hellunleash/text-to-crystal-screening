@@ -1,0 +1,125 @@
+{
+  "fig3a": {
+    "batches": 38,
+    "median_lt10": 0.9,
+    "median_lt20": 0.71,
+    "median_lt30": 0.49,
+    "overall_exact": 0.48421052631578954,
+    "per_formula": {
+      "BiBr3": 0.506,
+      "Cs2BiBr5": 0.32,
+      "Cs3Bi2Br9": 0.37,
+      "Cs3BiBr6": 0.35,
+      "Cs4BiBr7": 0.06,
+      "Cs5BiBr8": 0.01,
+      "Cs6BiBr9": 0.0,
+      "CsBi2Br7": 0.49,
+      "CsBiBr4": 0.655,
+      "CsBr": 0.671
+    }
+  },
+  "fig4a": {
+    "unique_compositions": 805,
+    "valid": 68,
+    "valid_no_br": 55,
+    "bromides": 10
+  },
+  "fig4b": {
+    "unique": 346,
+    "tiers": {
+      "0.025": 38,
+      "0.05": 138,
+      "0.15": 340
+    },
+    "below_known_hull": 8,
+    "new_tiers": {
+      "0.025": 35,
+      "0.05": 134,
+      "0.15": 336
+    },
+    "stable_generated": [
+      "opt_gen_Bi1Br6Cs3_20_10.cif",
+      "opt_gen_Bi2Br9Cs3_14_6.cif"
+    ],
+    "stable_all": [
+      "Bi:mp-23157",
+      "BiBr3:mp-568301",
+      "Br:Br2 (built, Cmca)",
+      "Cs3Bi2:mp-574498",
+      "Cs3Bi2Br9:opt_gen_Bi2Br9Cs3_14_6.cif",
+      "Cs3Bi:mp-635413",
+      "Cs3BiBr6:opt_gen_Bi1Br6Cs3_20_10.cif",
+      "Cs:mp-1",
+      "CsBi2:mp-23163",
+      "CsBi:mp-1205121",
+      "CsBr3:mp-27641",
+      "CsBr:mp-571222"
+    ],
+    "median_e_hull": 0.0570867856343586,
+    "recovered": [
+      "mp-22906",
+      "mp-27544",
+      "mp-568301",
+      "mp-571222"
+    ]
+  },
+  "fig4c": [
+    {
+      "label": "I",
+      "file": "opt_gen_Bi2Br9Cs3_14_1.cif",
+      "formula": "Cs3Bi2Br9",
+      "space_group": "P-3m1",
+      "e_hull": -1.9073486328125e-06,
+      "known": "mp-27544"
+    },
+    {
+      "label": "II",
+      "file": "opt_gen_Bi1Br6Cs3_20_10.cif",
+      "formula": "Cs3BiBr6",
+      "space_group": "P4_2/m",
+      "e_hull": -0.0165700197219846,
+      "known": ""
+    },
+    {
+      "label": "III",
+      "file": "opt_gen_Bi1Br6Cs3_10_7.cif",
+      "formula": "Cs3BiBr6",
+      "space_group": "R-3",
+      "e_hull": -0.0070126771926877,
+      "known": ""
+    },
+    {
+      "label": "IV",
+      "file": "opt_gen_Bi1Br7Cs4_12_1.cif",
+      "formula": "Cs4BiBr7",
+      "space_group": "P1",
+      "e_hull": -0.0042714079221086,
+      "known": ""
+    },
+    {
+      "label": "V",
+      "file": "opt_gen_Bi1Br5Cs2_16_16.cif",
+      "formula": "Cs2BiBr5",
+      "space_group": "P1",
+      "e_hull": -0.0033471286296857,
+      "known": ""
+    },
+    {
+      "label": "VI",
+      "file": "opt_gen_Bi1Br4Cs1_12_26.cif",
+      "formula": "CsBiBr4",
+      "space_group": "P-1",
+      "e_hull": 0.0066984494527195,
+      "known": ""
+    }
+  ],
+  "fig4d": {
+    "n_points": 352,
+    "cs3bi2br9_generated": 25,
+    "crystal_systems_cs3bi2br9": {
+      "triclinic": 21,
+      "trigonal": 3,
+      "monoclinic": 1
+    }
+  }
+}
