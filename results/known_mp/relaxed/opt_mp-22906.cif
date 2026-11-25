@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       CsBr
+_chemical_formula_sum              "Cs1 Br1"
+_cell_length_a       4.382768095512081
+_cell_length_b       4.382768107401194
+_cell_length_c       4.382768085468739
+_cell_angle_alpha    89.9999999870675
+_cell_angle_beta     89.99999988911394
+_cell_angle_gamma    89.99999997837779
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.9999999994702926  0.9999999998222622  1.4925304173142217e-10  1.0000
+  Br  Br1       1.0  0.5000000004949904  0.5000000000459444  0.5000000001134866  1.0000

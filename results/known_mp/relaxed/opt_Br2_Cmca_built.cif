@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Br8
+_chemical_formula_sum              "Br8"
+_cell_length_a       8.781098969707415
+_cell_length_b       4.597336148514541
+_cell_length_c       8.197090721507784
+_cell_angle_alpha    89.99999444022158
+_cell_angle_beta     90.00001286341121
+_cell_angle_gamma    89.99997115933314
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Br  Br1       1.0  0.4999999702896829  0.34972464709688944  0.8821451319029218  1.0000
+  Br  Br2       1.0  3.219444006461778e-09  0.6502757395215776  0.38214507329754854  1.0000
+  Br  Br3       1.0  0.49999999816569196  0.15027535779695175  0.38214499324347867  1.0000
+  Br  Br4       1.0  2.8514264854008212e-08  0.8497243387442158  0.8821450904722857  1.0000
+  Br  Br5       1.0  0.49999997792935497  0.8497164629748567  0.6178549585848782  1.0000
+  Br  Br6       1.0  2.793488422811512e-08  0.15028317559907484  0.11785493039575846  1.0000
+  Br  Br7       1.0  0.49999997153507736  0.6502833097854532  0.11785485187067128  1.0000
+  Br  Br8       1.0  2.32243934343662e-08  0.3497170037340347  0.6178549655151162  1.0000

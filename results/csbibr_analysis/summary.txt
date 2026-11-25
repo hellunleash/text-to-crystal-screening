@@ -1,0 +1,23 @@
+Known phases relaxed: 32 of 32
+Generated relaxed structures: 484; unique after relaxation: 346
+Unique metastable (< 0.15 eV/atom): 340
+  of which match a known phase: 4
+  of which new: 336
+Generated structures on the combined hull: 4 ['opt_gen_Bi1Br3_8_14.cif', 'opt_gen_Bi1Br6Cs3_20_10.cif', 'opt_gen_Bi2Br9Cs3_14_6.cif', 'opt_gen_Br1Cs1_20_142.cif']
+
+Known phases recovered (unique generated structure matches the MP structure):
+  mp-568301    BiBr3      C2/m     matched by 1 unique structure(s)
+  mp-27544     Cs3Bi2Br9  P-3m1    matched by 1 unique structure(s)
+  mp-571222    CsBr       Fm-3m    matched by 1 unique structure(s)
+  mp-22906     CsBr       Pm-3m    matched by 1 unique structure(s)
+
+Per formula: unique / metastable / new metastable / lowest e_hull (eV/atom)
+  BiBr3        92   89   88   -0.000
+  Cs2BiBr5     26   26   26   -0.003
+  Cs3Bi2Br9    25   25   24   -0.001
+  Cs3BiBr6      9    9    9   -0.017
+  Cs4BiBr7      5    5    5   -0.004
+  Cs5BiBr8      1    1    1   +0.010
+  CsBi2Br7     19   19   19   +0.012
+  CsBiBr4      61   60   60   +0.007
+  CsBr        108  106  104   -0.000
